@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JakeLab — iOS Apps</title>
+<meta name="description" content="JakeLab이 만든 iPhone 앱 모음. 가사 단어장, 비즈니스 패턴 영어·일본어·독일어, 원보드, 클립메모, 네온 속도계.">
+<meta property="og:title" content="JakeLab — iOS Apps">
+<meta property="og:description" content="JakeLab이 만든 iPhone 앱 모음.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101828'/%3E%3Ctext x='32' y='44' font-family='-apple-system,Helvetica,Arial' font-size='34' font-weight='700' fill='%237cc4ff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0d1117;
+    --panel:#151b24;
+    --line:#232c39;
+    --text:#e6edf6;
+    --muted:#93a1b5;
+    --accent:#7cc4ff;
+    --accent-soft:rgba(124,196,255,.12);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:radial-gradient(1200px 600px at 50% -200px, #16263a 0%, var(--bg) 60%) no-repeat, var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:72px 22px 80px}
+  header h1{
+    font-size:clamp(1.9rem,5vw,2.8rem);
+    letter-spacing:-.02em;
+    margin:0 0 12px;
+    font-weight:750;
+  }
+  header h1 .dot{color:var(--accent)}
+  .tagline{margin:0;color:var(--muted);font-size:1.02rem;max-width:52ch}
+  .badge{
+    display:inline-block;margin-bottom:22px;padding:5px 12px;border-radius:999px;
+    background:var(--accent-soft);color:var(--accent);
+    font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  }
+  h2{
+    font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);font-weight:650;
+    margin:56px 0 18px;
+  }
+  ul.apps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  ul.apps li{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:18px 20px;
+    display:flex;gap:16px;align-items:flex-start;
+  }
+  .ic{
+    flex:0 0 42px;height:42px;border-radius:11px;
+    background:linear-gradient(160deg,#22344c,#182233);
+    border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.15rem;font-weight:700;color:var(--accent);
+  }
+  .meta strong{display:block;font-size:1.02rem;font-weight:650;letter-spacing:-.01em}
+  .meta span{display:block;color:var(--muted);font-size:.9rem;margin-top:3px}
+  .meta .links{margin-top:8px;font-size:.86rem}
+  .meta .links a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(124,196,255,.35)}
+  .meta .links a:hover{border-bottom-color:var(--accent)}
+  .meta .links .sep{color:var(--line);margin:0 8px}
+  a.mail{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(124,196,255,.35)}
+  a.mail:hover{border-bottom-color:var(--accent)}
+  section.contact p{margin:0 0 10px;color:var(--muted)}
+  footer{
+    margin-top:64px;padding-top:22px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:.82rem;
+    display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;
+  }
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--accent)}
+  @media (max-width:480px){
+    .wrap{padding:48px 18px 60px}
+    ul.apps li{padding:16px}
+    .ic{flex-basis:36px;height:36px;border-radius:10px;font-size:1rem}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="badge">JakeLab · iOS</div>
+    <h1>JakeLab iOS Apps<span class="dot">.</span></h1>
+    <p class="tagline">작고 빠른 iPhone 앱을 만듭니다. 광고로 운영되는 무료 앱이며, 결제나 회원가입은 없습니다.</p>
+  </header>
+
+  <h2>Apps</h2>
+  <ul class="apps">
+    <li>
+      <div class="ic">가</div>
+      <div class="meta">
+        <strong>가사 단어장 — 노래로 배우는 외국어</strong>
+        <span>좋아하는 노래 가사로 일본어·영어 단어를 외웁니다.</span>
+        <div class="links">
+          <a href="https://omnis.tistory.com/189">개인정보처리방침</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="ic">EN</div>
+      <div class="meta">
+        <strong>비즈니스 패턴 영어 500</strong>
+        <span>업무에서 바로 쓰는 영어 문장 패턴 500개와 예문.</span>
+        <div class="links">
+          <a href="https://omnis.tistory.com/200">개인정보처리방침</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="ic">JP</div>
+      <div class="meta">
+        <strong>비즈니스 패턴 일본어 500</strong>
+        <span>비즈니스 일본어 문장 패턴 500개, 오프라인 음성 지원.</span>
+        <div class="links">
+          <a href="https://omnis.tistory.com/225">개인정보처리방침</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="ic">DE</div>
+      <div class="meta">
+        <strong>비즈니스 패턴 독일어 300</strong>
+        <span>A1·A2 수준 독일어 패턴 300개와 예문 900개.</span>
+        <div class="links">
+          <a href="https://omnis.tistory.com/category/Privacy%20Statement">개인정보처리방침</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="ic">₩</div>
+      <div class="meta">
+        <strong>원보드 — 환율·비트코인·단위</strong>
+        <span>환율, 코인, 금 시세와 단위 변환을 한 화면에서.</span>
+        <div class="links">
+          <a href="https://omnis.tistory.com/226">개인정보처리방침</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="ic">✂</div>
+      <div class="meta">
+        <strong>클립메모 — 위젯 원탭 복사</strong>
+        <span>자주 쓰는 문구를 위젯에서 한 번에 복사합니다.</span>
+        <div class="links">
+          <a href="https://omnis.tistory.com/227">개인정보처리방침</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="ic">◔</div>
+      <div class="meta">
+        <strong>네온 속도계 — GPS HUD</strong>
+        <span>GPS 기반 속도·주행 표시를 위한 가로 화면 HUD.</span>
+        <div class="links">
+          <a href="https://omnis.tistory.com/229">개인정보처리방침</a>
+        </div>
+      </div>
+    </li>
+  </ul>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>문의, 버그 제보, 개인정보 관련 요청은 아래 주소로 보내 주세요.</p>
+    <p><a class="mail" href="mailto:jake.lab@outlook.com">jake.lab@outlook.com</a></p>
+  </section>
+
+  <footer>
+    <div>© <span id="y">2026</span> JakeLab</div>
+    <div><a href="https://omnis.tistory.com/category/Privacy%20Statement">개인정보처리방침 모음</a> · <a href="app-ads.txt">app-ads.txt</a></div>
+  </footer>
+
+</div>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
